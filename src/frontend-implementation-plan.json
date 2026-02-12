@@ -1,0 +1,109 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Intellectual one-page landing site with hero image and final verdict link",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Ensure the site’s visible main title and the HTML document title match the exact provided text.",
+      "acceptanceCriteria": [
+        "The page prominently displays the exact title text in the hero/header area.",
+        "The HTML document title (browser tab) is exactly “Astrophysicist or a Doctor- Which remains relevant in the coming years? - An AI’s verdict” (including punctuation and capitalization)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Verify (and, if needed, set) the <title> to exactly “Astrophysicist or a Doctor- Which remains relevant in the coming years? - An AI’s verdict”."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the single-page app view that renders the exact title text prominently in the hero/header area."
+        },
+        {
+          "path": "frontend/src/main.tsx",
+          "operation": "modify",
+          "description": "Ensure the app renders the new App component as the single-page landing experience (keep existing providers intact unless they prevent public, unauthenticated rendering)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add single-page introductory landing content describing AI’s accelerating global job impact and the importance of out-of-the-box thinking.",
+      "acceptanceCriteria": [
+        "The landing page includes an intro section with readable English paragraphs covering both themes (AI’s accelerating impact on jobs globally, and the importance of out-of-the-box thinking).",
+        "The intro content is visible without requiring authentication or any backend calls."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add an intro section with English paragraphs covering (1) AI taking over jobs globally at exponential speed and (2) why out-of-the-box thinking matters in any field; ensure content is static and does not depend on backend calls."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add a concluding section with a “My Final Verdict” clickable link to the provided YouTube URL.",
+      "acceptanceCriteria": [
+        "A concluding section appears below the intro content and includes a sentence introducing the final verdict.",
+        "There is a clickable anchor element with visible text “My Final Verdict”.",
+        "Clicking the link navigates to exactly https://youtu.be/dQw4w9WgXcQ?si=gzsmRBQxQgK5430J (same query string)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add a concluding section below the intro with an English sentence introducing the final verdict and an anchor whose visible label is exactly “My Final Verdict” pointing to exactly https://youtu.be/dQw4w9WgXcQ?si=gzsmRBQxQgK5430J."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add and display a hero/title image (astrophysics + medicine + AI) as a static frontend asset near the top of the page.",
+      "acceptanceCriteria": [
+        "A hero/title image is present near the top of the landing page and renders reliably in the browser.",
+        "The image file is located under frontend/public/assets/generated and is loaded directly as a static asset (not fetched from the backend)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/hero-astrophysicist-doctor-ai.dim_1600x900.png",
+          "operation": "create",
+          "description": "Add the generated hero/title illustration asset at the exact path frontend/public/assets/generated/hero-astrophysicist-doctor-ai.dim_1600x900.png."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Reference and render the static hero image from frontend/public/assets/generated/hero-astrophysicist-doctor-ai.dim_1600x900.png near the top of the page (hero background or hero illustration)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Apply an intellectual/editorial Tailwind theme with strong typography, refined neutrals, subtle accents, and consistent section layout (avoid generic blue+purple gradients).",
+      "acceptanceCriteria": [
+        "The page uses a clear typographic hierarchy (distinct styling for title, headings, body text) and consistent spacing.",
+        "The color palette is cohesive and does not rely on a generic blue+purple gradient look.",
+        "The overall layout looks intentional and polished (hero + intro + concluding section), with consistent styling across sections."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Establish global Tailwind base styles and a refined neutral/accent palette via CSS variables (editorial/academic look), ensuring consistency across sections and avoiding a default blue+purple gradient aesthetic."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust Tailwind theme extensions (e.g., font stack, typography defaults, neutral/accent tokens) to support an editorial/academic visual system and consistent hierarchy across the single page."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Apply coherent Tailwind styling for layout (hero + intro + concluding), typographic hierarchy, spacing rhythm, and refined neutral color usage to deliver an “intellectual and amazing” look consistently across all sections."
+        }
+      ]
+    }
+  ]
+}

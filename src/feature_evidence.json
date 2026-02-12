@@ -1,0 +1,99 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-set-the-website-s-visible-main-title-and-the-browser-tab-title-to-exactly-astrophysicist-or-a-doctor-which-remains-relevant-in-the-coming-years-an-ai-s-verdict",
+      "featureTitle": "Set the website’s visible main title and the browser/tab title to exactly: “Astrophysicist or a Doctor- Which remains relevant in the coming years? - An AI’s verdict”.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx",
+        "frontend/src/main.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-single-page-introductory-landing-page-that-contains-english-copy-describing-1-ai-taking-over-jobs-around-the-world-at-an-exponential-speed-and-2-how-out-of-the-box-thinking-is-what-really-matters-in-any-field",
+      "featureTitle": "Create a single-page “introductory” landing page that contains English copy describing: (1) AI taking over jobs around the world at an exponential speed, and (2) how out-of-the-box thinking is what really matters in any field.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-concluding-section-that-says-in-english-that-if-the-reader-must-choose-one-then-here-is-the-final-verdict-and-include-the-provided-youtube-url-as-a-clickable-link-whose-visible-label-text-is-exactly-my-final-verdict-the-link-must-point-to-https-youtu-be-dqw4w9wgxcq-si-gzsmrbqxqgk5430j",
+      "featureTitle": "Add a concluding section that says, in English, that if the reader must choose one, then here is the final verdict, and include the provided YouTube URL as a clickable link whose visible label text is exactly “My Final Verdict”. The link must point to https://youtu.be/dQw4w9WgXcQ?si=gzsmRBQxQgK5430J.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-hero-title-image-that-is-visually-consistent-with-the-site-title-theme-astrophysics-medicine-ai-and-display-it-near-the-top-of-the-page-e-g-as-a-hero-background-or-hero-illustration-store-the-image-as-a-static-asset-in-frontend-public-assets-generated-and-reference-it-directly-from-the-frontend",
+      "featureTitle": "Add a hero/title image that is visually consistent with the site title theme (astrophysics + medicine + AI), and display it near the top of the page (e.g., as a hero background or hero illustration). Store the image as a static asset in frontend/public/assets/generated and reference it directly from the frontend.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-coherent-intellectual-and-amazing-visual-theme-across-the-site-typography-spacing-color-palette-section-layout-using-tailwind-styling-avoiding-a-blue-and-purple-default-look-unless-explicitly-needed-the-theme-should-feel-editorial-academic-e-g-strong-typographic-hierarchy-refined-neutrals-subtle-accents-and-remain-consistent-across-all-sections",
+      "featureTitle": "Apply a coherent “intellectual and amazing” visual theme across the site (typography, spacing, color palette, section layout) using Tailwind styling, avoiding a blue-and-purple default look unless explicitly needed. The theme should feel editorial/academic (e.g., strong typographic hierarchy, refined neutrals, subtle accents) and remain consistent across all sections.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

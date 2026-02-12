@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Create an intellectual-looking website titled “Astrophysicist or a Doctor- Which remains relevant in the coming years? - An AI’s verdict” with a matching title/hero image, an introductory page about AI rapidly taking over jobs and the importance of out-of-the-box thinking, and a concluding section linking to a YouTube video labeled “My Final Verdict”.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Hero/title illustration combining astrophysics (space/galaxy motifs), medicine (subtle medical symbols), and AI (abstract circuitry), editorial and intellectual style (hero-astrophysicist-doctor-ai.dim_1600x900.png)",
+  "existing_features": [
+    {
+      "id": "feature-set-the-website-s-visible-main-title-and-the-browser-tab-title-to-exactly-astrophysicist-or-a-doctor-which-remains-relevant-in-the-coming-years-an-ai-s-verdict",
+      "title": "Set the website’s visible main title and the browser/tab title to exactly: “Astrophysicist or a Doctor- Which remains relevant in the coming years? - An AI’s verdict”.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-single-page-introductory-landing-page-that-contains-english-copy-describing-1-ai-taking-over-jobs-around-the-world-at-an-exponential-speed-and-2-how-out-of-the-box-thinking-is-what-really-matters-in-any-field",
+      "title": "Create a single-page “introductory” landing page that contains English copy describing: (1) AI taking over jobs around the world at an exponential speed, and (2) how out-of-the-box thinking is what really matters in any field.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-concluding-section-that-says-in-english-that-if-the-reader-must-choose-one-then-here-is-the-final-verdict-and-include-the-provided-youtube-url-as-a-clickable-link-whose-visible-label-text-is-exactly-my-final-verdict-the-link-must-point-to-https-youtu-be-dqw4w9wgxcq-si-gzsmrbqxqgk5430j",
+      "title": "Add a concluding section that says, in English, that if the reader must choose one, then here is the final verdict, and include the provided YouTube URL as a clickable link whose visible label text is exactly “My Final Verdict”. The link must point to https://youtu.be/dQw4w9WgXcQ?si=gzsmRBQxQgK5430J.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-hero-title-image-that-is-visually-consistent-with-the-site-title-theme-astrophysics-medicine-ai-and-display-it-near-the-top-of-the-page-e-g-as-a-hero-background-or-hero-illustration-store-the-image-as-a-static-asset-in-frontend-public-assets-generated-and-reference-it-directly-from-the-frontend",
+      "title": "Add a hero/title image that is visually consistent with the site title theme (astrophysics + medicine + AI), and display it near the top of the page (e.g., as a hero background or hero illustration). Store the image as a static asset in frontend/public/assets/generated and reference it directly from the frontend.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-intellectual-and-amazing-visual-theme-across-the-site-typography-spacing-color-palette-section-layout-using-tailwind-styling-avoiding-a-blue-and-purple-default-look-unless-explicitly-needed-the-theme-should-feel-editorial-academic-e-g-strong-typographic-hierarchy-refined-neutrals-subtle-accents-and-remain-consistent-across-all-sections",
+      "title": "Apply a coherent “intellectual and amazing” visual theme across the site (typography, spacing, color palette, section layout) using Tailwind styling, avoiding a blue-and-purple default look unless explicitly needed. The theme should feel editorial/academic (e.g., strong typographic hierarchy, refined neutrals, subtle accents) and remain consistent across all sections.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Set website title to “Astrophysicist or a Doctor- Which remains relevant in the coming years? - An AI’s verdict” and apply an intellectual/amazing visual style.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add a title/hero photo visually matching the site title theme.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Create an introductory page section discussing AI taking over jobs globally at exponential speed and emphasizing out-of-the-box thinking.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add a concluding section with the YouTube link displayed as text “My Final Verdict” pointing to https://youtu.be/dQw4w9WgXcQ?si=gzsmRBQxQgK5430J.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Astrophysicist or a Doctor- Which remains relevant in the coming years? - An AI’s verdict",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

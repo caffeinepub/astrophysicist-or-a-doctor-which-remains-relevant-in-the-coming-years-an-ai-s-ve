@@ -1,0 +1,6 @@
+{
+  "frontend/src/App.tsx": "Single-page landing component featuring the exact title, hero image, intellectual content about AI's impact on careers and out-of-the-box thinking, and a link to the \"final verdict\" YouTube video with proper footer attribution.",
+  "frontend/src/index.css": "Global styles with a refined intellectual color palette using OKLCH (deep navy primary, warm amber accents, sophisticated neutrals) for both light and dark modes, with base typography settings.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended font families (serif for headings), custom color tokens, and typography plugin settings for an editorial/academic aesthetic.",
+  "frontend/src/hooks/useQueries.ts": "Minimal placeholder file as the application uses only static content without backend queries."
+}

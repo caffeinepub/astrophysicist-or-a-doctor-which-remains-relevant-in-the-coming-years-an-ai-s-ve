@@ -1,0 +1,15 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no backend logic.",
+  "feature_evidence.json": "JSON report listing implemented features, associated files, components, tests, and confidence levels.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing key frontend files, styling, config, and placeholder hooks.",
+  "frontend/index.css": "Tailwind base styles defining a full OKLCH color system and global background/foreground variables.",
+  "frontend/index.html": "HTML entry point defining the site title and loading the React app root.",
+  "frontend/src/App.tsx": "Main landing page component rendering the title, hero image, explanatory copy, and final-verdict link.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages a backend actor instance based on the user’s identity.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Complete Internet Identity auth provider and hook managing login state, identity loading, and logout.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder module exporting nothing because the app uses no backend queries.",
+  "frontend/src/index.css": "Refined Tailwind theme with editorial color palette and typography settings for light and dark modes.",
+  "frontend/src/main.tsx": "React entry file mounting App with QueryClient and InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Configures Tailwind with dark mode, content paths, extended fonts, colors, and container settings, and includes typography, container-queries, and animation plugins.",
+  "project_state.json": "Stores project metadata and requirements, including site summary, required features, image needs, and versioning details."
+}

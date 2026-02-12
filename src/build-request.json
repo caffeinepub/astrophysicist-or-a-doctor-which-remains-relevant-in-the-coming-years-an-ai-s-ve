@@ -1,0 +1,111 @@
+{
+  "kind": "build_request",
+  "title": "Intellectual one-page website with hero image and “My Final Verdict” link",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Set the website’s visible main title and the browser/tab title to exactly: “Astrophysicist or a Doctor- Which remains relevant in the coming years? - An AI’s verdict”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "keep the title of the site named “Astrophysicist or a Doctor- Which remains relevant in the coming years? - An AI’s verdict”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The page prominently displays the exact title text in the hero/header area.",
+        "The HTML document title (browser tab) is exactly “Astrophysicist or a Doctor- Which remains relevant in the coming years? - An AI’s verdict” (including punctuation and capitalization)."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a single-page “introductory” landing page that contains English copy describing: (1) AI taking over jobs around the world at an exponential speed, and (2) how out-of-the-box thinking is what really matters in any field.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "have the introductory page talking about how to how AI is taking over jobs around the world and that too at an exponential speed, and how out of the box thinking is what really matters in whatever field you go."
+        ]
+      },
+      "acceptanceCriteria": [
+        "The landing page includes an intro section with readable English paragraphs covering both themes (AI’s accelerating impact on jobs globally, and the importance of out-of-the-box thinking).",
+        "The intro content is visible without requiring authentication or any backend calls."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add a concluding section that says, in English, that if the reader must choose one, then here is the final verdict, and include the provided YouTube URL as a clickable link whose visible label text is exactly “My Final Verdict”. The link must point to https://youtu.be/dQw4w9WgXcQ?si=gzsmRBQxQgK5430J.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "And then say that however, if you really are to choose one, then here is my final verdict- https://youtu.be/dQw4w9WgXcQ?si=gzsmRBQxQgK5430J",
+          "paste this link, but if I possible, change the name of the link to say “My Final Verdict”."
+        ]
+      },
+      "acceptanceCriteria": [
+        "A concluding section appears below the intro content and includes a sentence introducing the final verdict.",
+        "There is a clickable anchor element with visible text “My Final Verdict”.",
+        "Clicking the link navigates to exactly https://youtu.be/dQw4w9WgXcQ?si=gzsmRBQxQgK5430J (same query string)."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add a hero/title image that is visually consistent with the site title theme (astrophysics + medicine + AI), and display it near the top of the page (e.g., as a hero background or hero illustration). Store the image as a static asset in frontend/public/assets/generated and reference it directly from the frontend.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "keep the title photo also something similar to the title"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A hero/title image is present near the top of the landing page and renders reliably in the browser.",
+        "The image file is located under frontend/public/assets/generated and is loaded directly as a static asset (not fetched from the backend)."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Apply a coherent “intellectual and amazing” visual theme across the site (typography, spacing, color palette, section layout) using Tailwind styling, avoiding a blue-and-purple default look unless explicitly needed. The theme should feel editorial/academic (e.g., strong typographic hierarchy, refined neutrals, subtle accents) and remain consistent across all sections.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Make the whole website look very intellectual and amazing"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The page uses a clear typographic hierarchy (distinct styling for title, headings, body text) and consistent spacing.",
+        "The color palette is cohesive and does not rely on a generic blue+purple gradient look.",
+        "The overall layout looks intentional and polished (hero + intro + concluding section), with consistent styling across sections."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for all user-facing text.",
+    "Do not edit files under frontend/src/components/ui or other immutable paths listed in SYSTEM_CONTEXT; compose them instead if needed.",
+    "Do not introduce additional backend services; keep within the provided React + Motoko template."
+  ],
+  "nonGoals": [
+    "No multi-page routing requirement beyond a single landing/intro page.",
+    "No authentication (Internet Identity) requirement.",
+    "No comments, like buttons, analytics, subscriptions, or other interactive features beyond the single external link."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Hero/title illustration combining astrophysics (space/galaxy motifs), medicine (subtle medical symbols), and AI (abstract circuitry), editorial and intellectual style (hero-astrophysicist-doctor-ai.dim_1600x900.png)"
+    ],
+    "edits": []
+  }
+}
